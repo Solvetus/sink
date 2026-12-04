@@ -4,7 +4,11 @@
   "links": [
     {
       "slug": "nordpass",
-      "url": "https://go.nordpass.io/aff_c?offer_id=488&aff_id=161943&url_id=9356"
+      "url": "https://go.nordpass.io/aff_c?offer_id=754&aff_id=161943"
+    },
+    {
+      "slug": "nordpass-personal",
+      "url": "https://go.nordpass.io/aff_c?offer_id=488&aff_id=161943"
     },
     {
       "slug": "nordvpn",
