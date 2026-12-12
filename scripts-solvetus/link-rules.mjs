@@ -14,7 +14,9 @@
 //      query string and no fragment, used VERBATIM (decision 2026-11-26: same rule as Nord; impact.com does the tracking).
 //   4. a Proton affiliate link, exactly https://go.getproton.me/aff_c?offer_id=<digits>&aff_id=22411[&url_id=<digits>] and nothing
 //      else (no other parameter, no utm_*, no fragment), used VERBATIM (decision 2026-11-27: same rule as Nord and Namecheap).
-//   5. anything else: https, with utm_source=<the file's utm_source>, utm_medium=referral and a utm_campaign.
+//   5. an Infomaniak affiliate link, exactly https://www.infomaniak.com/<path> with the query string utm_term=<id> and nothing else (no other
+//      parameter, no fragment), used VERBATIM (decision 2026-12-12: Infomaniak's programme attributes by utm_term; same rule as Nord).
+//   6. anything else: https, with utm_source=<the file's utm_source>, utm_medium=referral and a utm_campaign.
 // Slug rules and the "plain redirect only" field rule apply to both.
 import { pathToFileURL } from 'node:url'
 
@@ -50,6 +52,14 @@ export const isProtonAffiliateLink = (u) => {
   return /^\d+$/.test(offer ?? '') && u.searchParams.get('aff_id') === PROTON_AFF_ID && (url === null || /^\d+$/.test(url))
 }
 
+const INFOMANIAK_HOST = 'www.infomaniak.com'
+/** @param {URL} u */
+export const isInfomaniakAffiliateLink = (u) => {
+  if (u.protocol !== 'https:' || u.hostname !== INFOMANIAK_HOST || u.hash) return false
+  const keys = [...u.searchParams.keys()]
+  return keys.length === 1 && keys[0] === 'utm_term' && /^[a-z0-9]+$/.test(u.searchParams.get('utm_term') ?? '') && u.search === `?utm_term=${u.searchParams.get('utm_term')}`
+}
+
 /** @param {{slug:string,url:string}} l @param {string} utmSource */
 export function linkProblems(l, utmSource) {
   const out = []
@@ -66,6 +76,8 @@ export function linkProblems(l, utmSource) {
     if (!isNamecheapAffiliateLink(u)) out.push(`${l.slug}: a Namecheap destination must be https://namecheap.pxf.io/c/<id>/<id>/<id>, verbatim: no query string, no fragment`)
   } else if (u.hostname === PROTON_HOST) {
     if (!isProtonAffiliateLink(u)) out.push(`${l.slug}: a Proton destination must be https://go.getproton.me/aff_c with offer_id and aff_id=${PROTON_AFF_ID} (url_id optional), verbatim: no other parameter, no utm_*, no fragment`)
+  } else if (u.hostname === INFOMANIAK_HOST) {
+    if (!isInfomaniakAffiliateLink(u)) out.push(`${l.slug}: an Infomaniak destination must be https://www.infomaniak.com/<path>?utm_term=<id>, verbatim: no other parameter, no utm_source/medium/campaign, no fragment`)
   } else {
     if (u.searchParams.get('utm_source') !== utmSource) out.push(`${l.slug}: utm_source must be ${utmSource}`)
     if (u.searchParams.get('utm_medium') !== 'referral') out.push(`${l.slug}: utm_medium must be referral`)
@@ -124,6 +136,15 @@ export function selfTest() {
     ['a Proton link on another host (look-alike) is refused', { slug: 'proton-vpn', url: 'https://go.getproton.me.evil.example/aff_c?offer_id=26&aff_id=22411' }, 1],
     ['a Proton link on another Proton host still needs the UTMs', { slug: 'proton-vpn', url: 'https://protonvpn.com/aff_c?offer_id=26&aff_id=22411' }, 1],
     ['an http Proton link is refused', { slug: 'proton-vpn', url: 'http://go.getproton.me/aff_c?offer_id=26&aff_id=22411' }, 1],
+    ['an Infomaniak link with only utm_term passes, verbatim', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com/fr/ksuite?utm_term=62ecf537ca7ff' }, 0],
+    ['an Infomaniak goto link passes, verbatim', { slug: 'infomaniak-home-en', url: 'https://www.infomaniak.com/goto/en/home?utm_term=62ecf537ca7ff' }, 0],
+    ['an Infomaniak link with our UTMs appended is refused', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com/fr/ksuite?utm_term=62ecf537ca7ff&utm_source=solvetuscom&utm_medium=referral&utm_campaign=x' }, 1],
+    ['an Infomaniak link without utm_term is refused', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com/fr/ksuite' }, 1],
+    ['an Infomaniak link with only our UTMs is refused', { slug: 'infomaniak-ksuite-fr', url: `https://www.infomaniak.com/fr/ksuite${utm}` }, 1],
+    ['an Infomaniak link with a fragment is refused', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com/fr/ksuite?utm_term=62ecf537ca7ff#a' }, 1],
+    ['an Infomaniak link with an empty utm_term is refused', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com/fr/ksuite?utm_term=' }, 1],
+    ['an http Infomaniak link is refused', { slug: 'infomaniak-ksuite-fr', url: 'http://www.infomaniak.com/fr/ksuite?utm_term=62ecf537ca7ff' }, 1],
+    ['an Infomaniak look-alike host still needs the UTMs', { slug: 'infomaniak-ksuite-fr', url: 'https://www.infomaniak.com.evil.example/fr/ksuite?utm_term=62ecf537ca7ff' }, 1],
     ['a Nord support page (not an affiliate host) with our three UTMs passes', { slug: 'nordvpn-revolut', url: `https://support.nordvpn.com/hc/en-us/articles/30639649532049${utm}` }, 0],
     ['a Nord support page without our UTMs is caught', { slug: 'nordvpn-revolut', url: 'https://support.nordvpn.com/hc/en-us/articles/30639649532049' }, 1],
     ['a vendor home page that is not an affiliate host (fastvpn.com) passes with our three UTMs', { slug: 'fastvpn-site', url: `https://www.fastvpn.com/${utm}` }, 0],

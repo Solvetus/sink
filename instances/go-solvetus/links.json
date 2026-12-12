@@ -291,6 +291,266 @@
       "url": "https://www.odoo.com/r/YH1b"
     },
     {
+      "slug": "infomaniak",
+      "url": "https://www.infomaniak.com/goto/en/home?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-home-en",
+      "url": "https://www.infomaniak.com/goto/en/home?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-web-hosting-en",
+      "url": "https://www.infomaniak.com/goto/en/hosting.web?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-mail-hosting-en",
+      "url": "https://www.infomaniak.com/goto/en/hosting.mail?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-managed-cloud-en",
+      "url": "https://www.infomaniak.com/goto/en/hosting.managed-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-nas-synology-en",
+      "url": "https://www.infomaniak.com/goto/en/hosting.synology?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-wordpress-en",
+      "url": "https://www.infomaniak.com/goto/en/my-easy-site?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-kdrive-en",
+      "url": "https://www.infomaniak.com/en/kdrive/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-swiss-backup-en",
+      "url": "https://www.infomaniak.com/en/swiss-backup/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-ksuite-en",
+      "url": "https://www.infomaniak.com/en/ksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-myksuite-en",
+      "url": "https://www.infomaniak.com/en/ksuite/myksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-public-cloud-en",
+      "url": "https://www.infomaniak.com/en/hosting/public-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-llm-api-en",
+      "url": "https://www.infomaniak.com/en/hosting/llm-api?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-cloud-en",
+      "url": "https://www.infomaniak.com/en/hosting/vps-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-lite-en",
+      "url": "https://www.infomaniak.com/en/hosting/vps-lite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-jelastic-en",
+      "url": "https://www.infomaniak.com/en/hosting/dedicated-and-cloud-servers/jelastic-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-site-creator-en",
+      "url": "https://www.infomaniak.com/en/create-a-website/site-creator?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-home-fr",
+      "url": "https://www.infomaniak.com/goto/fr/home?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-web-hosting-fr",
+      "url": "https://www.infomaniak.com/goto/fr/hosting.web?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-mail-hosting-fr",
+      "url": "https://www.infomaniak.com/goto/fr/hosting.mail?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-managed-cloud-fr",
+      "url": "https://www.infomaniak.com/goto/fr/hosting.managed-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-nas-synology-fr",
+      "url": "https://www.infomaniak.com/goto/fr/hosting.synology?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-wordpress-fr",
+      "url": "https://www.infomaniak.com/goto/fr/my-easy-site?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-kdrive-fr",
+      "url": "https://www.infomaniak.com/fr/kdrive/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-swiss-backup-fr",
+      "url": "https://www.infomaniak.com/fr/swiss-backup/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-ksuite-fr",
+      "url": "https://www.infomaniak.com/fr/ksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-myksuite-fr",
+      "url": "https://www.infomaniak.com/fr/ksuite/myksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-public-cloud-fr",
+      "url": "https://www.infomaniak.com/fr/hebergement/public-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-llm-api-fr",
+      "url": "https://www.infomaniak.com/fr/hebergement/llm-api?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-cloud-fr",
+      "url": "https://www.infomaniak.com/fr/hebergement/vps-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-lite-fr",
+      "url": "https://www.infomaniak.com/fr/hebergement/vps-lite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-jelastic-fr",
+      "url": "https://www.infomaniak.com/fr/hebergement/serveurs-dedies-et-cloud/jelastic-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-site-creator-fr",
+      "url": "https://www.infomaniak.com/fr/creer-un-site/site-creator?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-home-it",
+      "url": "https://www.infomaniak.com/goto/it/home?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-web-hosting-it",
+      "url": "https://www.infomaniak.com/goto/it/hosting.web?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-mail-hosting-it",
+      "url": "https://www.infomaniak.com/goto/it/hosting.mail?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-managed-cloud-it",
+      "url": "https://www.infomaniak.com/goto/it/hosting.managed-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-nas-synology-it",
+      "url": "https://www.infomaniak.com/goto/it/hosting.synology?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-wordpress-it",
+      "url": "https://www.infomaniak.com/goto/it/my-easy-site?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-kdrive-it",
+      "url": "https://www.infomaniak.com/it/kdrive/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-swiss-backup-it",
+      "url": "https://www.infomaniak.com/it/swiss-backup/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-ksuite-it",
+      "url": "https://www.infomaniak.com/it/ksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-myksuite-it",
+      "url": "https://www.infomaniak.com/it/ksuite/myksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-public-cloud-it",
+      "url": "https://www.infomaniak.com/it/hosting/public-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-llm-api-it",
+      "url": "https://www.infomaniak.com/it/hosting/llm-api?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-cloud-it",
+      "url": "https://www.infomaniak.com/it/hosting/vps-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-lite-it",
+      "url": "https://www.infomaniak.com/it/hosting/vps-lite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-jelastic-it",
+      "url": "https://www.infomaniak.com/it/hosting/server-dedicati-e-cloud/jelastic-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-site-creator-it",
+      "url": "https://www.infomaniak.com/it/creare-un-sito-web/site-creator?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-home-es",
+      "url": "https://www.infomaniak.com/goto/es/home?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-web-hosting-es",
+      "url": "https://www.infomaniak.com/goto/es/hosting.web?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-mail-hosting-es",
+      "url": "https://www.infomaniak.com/goto/es/hosting.mail?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-managed-cloud-es",
+      "url": "https://www.infomaniak.com/goto/es/hosting.managed-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-nas-synology-es",
+      "url": "https://www.infomaniak.com/goto/es/hosting.synology?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-wordpress-es",
+      "url": "https://www.infomaniak.com/goto/es/my-easy-site?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-kdrive-es",
+      "url": "https://www.infomaniak.com/es/kdrive/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-swiss-backup-es",
+      "url": "https://www.infomaniak.com/es/swiss-backup/?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-ksuite-es",
+      "url": "https://www.infomaniak.com/es/ksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-myksuite-es",
+      "url": "https://www.infomaniak.com/es/ksuite/myksuite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-public-cloud-es",
+      "url": "https://www.infomaniak.com/es/alojamiento/public-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-llm-api-es",
+      "url": "https://www.infomaniak.com/es/alojamiento/llm-api?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-cloud-es",
+      "url": "https://www.infomaniak.com/es/alojamiento/vps-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-vps-lite-es",
+      "url": "https://www.infomaniak.com/es/alojamiento/vps-lite?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-jelastic-es",
+      "url": "https://www.infomaniak.com/es/alojamiento/servidores-dedicados-y-cloud/jelastic-cloud?utm_term=62ecf537ca7ff"
+    },
+    {
+      "slug": "infomaniak-site-creator-es",
+      "url": "https://www.infomaniak.com/es/crear-su-sitio-web/site-creator?utm_term=62ecf537ca7ff"
+    },
+    {
       "slug": "link-check",
       "url": "https://solvetus.com/?utm_source=solvetuscom&utm_medium=referral&utm_campaign=link-check"
     }
